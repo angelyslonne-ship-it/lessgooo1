@@ -1,0 +1,97 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e1a"/>
+      <stop offset="100%" stop-color="#161b2e"/>
+    </linearGradient>
+    <linearGradient id="brainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#e879f9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgGrad)"/>
+
+  <!-- glow behind brain -->
+  <circle cx="400" cy="230" r="220" fill="url(#glow)"/>
+
+  <!-- decorative dots -->
+  <g opacity="0.15">
+    <circle cx="60" cy="60" r="2" fill="#ffffff"/>
+    <circle cx="110" cy="60" r="2" fill="#ffffff"/>
+    <circle cx="160" cy="60" r="2" fill="#ffffff"/>
+    <circle cx="640" cy="440" r="2" fill="#ffffff"/>
+    <circle cx="690" cy="440" r="2" fill="#ffffff"/>
+    <circle cx="740" cy="440" r="2" fill="#ffffff"/>
+  </g>
+
+  <!-- Neural network lines (background layer) -->
+  <g stroke="#334155" stroke-width="1.2" opacity="0.6">
+    <line x1="220" y1="150" x2="330" y2="200"/>
+    <line x1="220" y1="220" x2="330" y2="200"/>
+    <line x1="220" y1="290" x2="330" y2="260"/>
+    <line x1="220" y1="150" x2="330" y2="260"/>
+    <line x1="580" y1="150" x2="470" y2="200"/>
+    <line x1="580" y1="220" x2="470" y2="200"/>
+    <line x1="580" y1="290" x2="470" y2="260"/>
+    <line x1="580" y1="150" x2="470" y2="260"/>
+    <line x1="330" y1="200" x2="330" y2="330"/>
+    <line x1="470" y1="200" x2="470" y2="330"/>
+  </g>
+
+  <!-- Outer neuron nodes left -->
+  <g fill="#38bdf8">
+    <circle cx="220" cy="150" r="7"/>
+    <circle cx="220" cy="220" r="7"/>
+    <circle cx="220" cy="290" r="7"/>
+  </g>
+  <!-- Outer neuron nodes right -->
+  <g fill="#c084fc">
+    <circle cx="580" cy="150" r="7"/>
+    <circle cx="580" cy="220" r="7"/>
+    <circle cx="580" cy="290" r="7"/>
+  </g>
+
+  <!-- Brain / head silhouette made of circuit-style path -->
+  <g transform="translate(310,110)">
+    <path d="M90 0 
+             C 40 0 5 35 5 80 
+             C 5 100 12 115 22 128
+             C 15 140 15 158 28 168
+             C 25 182 35 196 52 198
+             C 58 212 78 220 95 214
+             C 112 222 132 214 138 198
+             C 155 196 165 182 162 168
+             C 175 158 175 140 168 128
+             C 178 115 185 100 185 80
+             C 185 35 150 0 90 0 Z"
+          fill="none" stroke="url(#brainGrad)" stroke-width="4"/>
+    <!-- inner circuit lines -->
+    <path d="M60 40 L60 80 L100 80 L100 130 M100 80 L140 80 M60 110 L90 110 L90 160" 
+          fill="none" stroke="url(#brainGrad)" stroke-width="2.5" opacity="0.85"/>
+    <circle cx="60" cy="40" r="4" fill="#22d3ee"/>
+    <circle cx="100" cy="130" r="4" fill="#e879f9"/>
+    <circle cx="140" cy="80" r="4" fill="#818cf8"/>
+    <circle cx="90" cy="160" r="4" fill="#22d3ee"/>
+    <circle cx="60" cy="110" r="4" fill="#818cf8"/>
+  </g>
+
+  <!-- Middle connecting nodes -->
+  <g fill="#f8fafc">
+    <circle cx="330" cy="200" r="6"/>
+    <circle cx="330" cy="260" r="6"/>
+    <circle cx="470" cy="200" r="6"/>
+    <circle cx="470" cy="260" r="6"/>
+    <circle cx="330" cy="330" r="6"/>
+    <circle cx="470" cy="330" r="6"/>
+  </g>
+
+  <!-- Title -->
+  <text x="400" y="440" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f8fafc" letter-spacing="4">INTELLIGENCE ARTIFICIELLE</text>
+  <text x="400" y="462" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#64748b" letter-spacing="2">APPRENTISSAGE • DONNÉES • INNOVATION</text>
+</svg>
